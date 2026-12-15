@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/ajmichaelucd/mic.sim/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/ajmichaelucd/mic.sim/blob/v0.2.1/DESCRIPTION)
 
 Michael A (2026). *mic.sim: Simulating and Fitting Models to MIC Data*.
 R package version 0.2.1, <https://github.com/ajmichaelucd/mic.sim>.
